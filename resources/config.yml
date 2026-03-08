@@ -1,0 +1,11 @@
+---
+local: false
+database:
+  type: mysql
+  mysql:
+    host:
+    username:
+    password: ""
+    schema: "minigames"
+  worker-limit: 3
+...

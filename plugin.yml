@@ -1,0 +1,7 @@
+name: UHC-Core
+main: UHC\Main
+api: [3.4.0, 4.0.0]
+version: 2.0.0
+author: Infernus101
+depend:
+  - Gandalf
